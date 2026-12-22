@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-22
+
+### Changed
+- Update TPStreams Android Player from 1.2.22 to **1.3.1**:
+  - Support playback, offline downloads, and download resume for Manifest Shield–protected DASH streams, with automatic fallback when Manifest Shield is not enabled.
+  - Restore normal playback pause and resume when switching apps after a failed fullscreen transition.
+  - Keep Media3 exception names readable in error reports from minified apps.
+  - Fix entering fullscreen when rotating to landscape using Android's rotation button while auto-rotate is off.
+  - Restore the download quality picker when no resolution is specified.
+
 ## [1.1.32] - 2026-11-23
 
 ### Changed
